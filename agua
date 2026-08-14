@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+ <html lang="pt-br">
+
+ <head>
+        <title>H²O</title>
+        <style>
+
+            @font-face {
+                font-family: 'FT'; 
+                src: url('FT/FtVortex-G3ZDy.otf') format('opentype'); 
+                font-weight: normal;
+                font-style: normal;
+
+            }
+
+            :root {
+                --cor-fundo-tela: #beb6b6;
+                --cor-fundo-conteudo: rgb(255, 255, 255);
+                --cor-texto: rgb(0, 0, 0);
+                --cor-botao: rgb(124, 118, 118);
+                --cor-texto-botao: rgb(248, 248, 248);
+                --cor-pista-switch: #7c7676;
+            }
+
+            body.dark {
+                --cor-fundo-tela: #0f0f0f;
+                --cor-fundo-conteudo: rgb(41, 39, 39);
+                --cor-texto: rgb(236, 232, 232);
+                --cor-botao: rgb(56, 53, 53);
+                --cor-texto-botao: rgb(248, 248, 248);
+                --cor-pista-switch: rgba(155, 184, 155, 0.4);
+             
+
+            }
+
+            body.dark .im {
+                
+            }
+
+            body {
+                background-color: var(--cor-fundo-tela);
+                margin: 0;
+                padding: 0;
+                display: flex;
+                justify-content: center;     
+                background-size: 60px 60px;
+                background-position: 0 0, 30px 30px;
+                transition: background-color 0.4s ease;
+            }
+
+            .con {
+                background-color: var(--cor-fundo-conteudo);
+                width: 100%;
+                max-width: 1200px;
+                padding: 30px;
+                box-sizing: border-box;
+                min-height: 100vh;
+                transition: background-color 0.4s ease;
+            }
+            header {
+                color: var(--cor-texto);
+                font-family: 'FT', sans-serif;
+                margin: 0 auto;
+                max-width: 700px;
+                font-size: 40px;
+                padding: 10px;
+                transition: color 0.3s;
+                text-align: center;
+                stroke: black;
+            }
+
+            body.dark .switch-botao {
+                transform: translateX(30px);
+            }
+
+            header:hover {
+                color: var(--cor-texto);
+            }
+
+            .meu:hover {
+                color: rgb(106, 152, 212);
+                background-color: rgb(rgb(58, 74, 146), rgb(18, 21, 184), blue);
+                transition: background-color 0.3s ease;
+                transition: color 0.3s ease;
+            }
+
+            .meu-botao {
+                color: var(--cor-texto-botao);
+                background-color: var(--cor-botao);
+            
+                padding: 12px 24px; 
+                cursor: pointer;
+                transition: all 0.3s ease; 
+                font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+                font-size: 30px;
+                
+                display: block; 
+                width: 300px;   
+                margin: 20px auto; 
+            }
+
+            .meu-botao:hover {
+                color:#3d59b4;
+                background-color: rgb(182, 168, 168);
+            }
+
+            .im {
+                display: flex;
+                justify-content: center;
+            }
+
+            
+
+            .ec {
+                position: absolute;
+                top: 20px;
+                left: 20px;
+                padding: 10px 15px;
+                cursor: pointer;
+                background-color: var(--cor-botao);
+                color: var(--cor-texto-botao);
+                font-family: sans-serif;
+                font-weight: bold;
+                border-radius: 5px;
+            }
+
+            .ec {
+                font-family:'Courier New', Courier, monospace;
+            }
+
+            .switch-container {
+                position: absolute;
+                top: 20px;
+                left: 20px;
+                width: 60px;
+                height: 30px;
+                background-color: var(--cor-pista-switch);
+                border-radius: 15px;
+                cursor: pointer;
+                padding: 3px;
+                box-sizing: border-box;
+                display: flex;
+                align-items: center;
+                box-shadow: 0 4px 10px var(--sombra-botao);
+                transition: background-color 0.3s ease;
+            }
+
+            .switch-botao {
+                width: 24px;
+                height: 24px;
+                background-color: #ffffff;
+                border-radius: 50%;
+                transition: transform 0.6s cubic-bezier(0.68, -0.55, 0.27, 1.5); 
+            }
+        </style>
+ </head>
+ <body>
+     <div class="switch-container" onclick="AlternarModo()">
+        <div class="switch-botao"></div>
+     </div>
+    <div class="con">
+
+        <header>
+            <h1 class="meu">A água 🌊
+            </h1> 
+            <button onclick="window.location.href='file:///tmp/guest-bejd4k/plova/porque.html'" class="meu-botao">
+                Por que precisamamos?
+            </button>
+            <button onclick="window.location.href='https://www.ifsc.edu.br/web/ifsc-verifica/w/escassez-de-agua-entenda-por-que-esse-problema-tambem-e-seu'" class="meu-botao">
+                Por que ela pode ficar escassa? (ifsc)
+            </button>
+            <button onclick="window.location.href='https://tratabrasil.org.br/5-dicas-de-ouro-para-fazer-ja-e-preservar-o-consumo-de-agua/'" class="meu-botao">
+                Como podemos mudar isso? (instituto TB)
+            </button>
+        </header>
+        <div class="im">
+            <img src="file:///tmp/guest-bejd4k/Downloads/AEI5Nik.jpeg">
+    
+        </div>
+
+    </div>
+    <br>
+    <script>
+        function AlternarModo() {
+            document.body.classList.toggle('dark')
+        }
+    </script>
+ </body>
+ </html>
